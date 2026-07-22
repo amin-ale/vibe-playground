@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>QuickNotes</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+      input, textarea { display: block; width: 100%; margin: 0.4rem 0; padding: 0.5rem; }
+      button { margin: 0.2rem 0.2rem 0.2rem 0; padding: 0.5rem 1rem; }
+      .banner { background: #fee2e2; border: 1px solid #ef4444; padding: 0.75rem; border-radius: 6px; }
+      ul { padding-left: 1.2rem; }
+    </style>
+  </head>
+  <body>
+    <div class="banner">
+      Intentionally vulnerable demo. Do not deploy on the public internet.
+    </div>
+    <h1>QuickNotes</h1>
+    <p id="status"></p>
+
+    <h2>Account</h2>
+    <input id="username" placeholder="username" />
+    <input id="password" type="password" placeholder="password" />
+    <button onclick="register()">Register</button>
+    <button onclick="login()">Login</button>
+
+    <h2>New note</h2>
+    <input id="noteTitle" placeholder="title" />
+    <textarea id="noteBody" placeholder="body"></textarea>
+    <button onclick="createNote()">Save</button>
+    <button onclick="loadNotes()">Refresh</button>
+
+    <h2>Notes</h2>
+    <ul id="notes"></ul>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

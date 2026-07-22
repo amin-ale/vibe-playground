@@ -1,0 +1,10 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.env
+dist/
+*.egg-info/
+*.db
+app/server_secret.txt
+.pytest_cache/
