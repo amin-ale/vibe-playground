@@ -2,7 +2,7 @@
 
 # vibe-playground
 
-> ## Intentionally vulnerable. Never expose this publicly.
+> ## Intentionally vulnerable app for security training. Never expose this publicly.
 > This app ships with **12 deliberately planted security holes**. It exists to be
 > broken: for training, demos, and interview-free proof of what "vibe-coded"
 > apps get wrong. Run it only on a machine you control, bound to `localhost`,
